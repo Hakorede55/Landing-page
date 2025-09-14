@@ -1,0 +1,83 @@
+         body{
+            background-color:white;
+            padding: 30px;
+        }
+         header {
+            background: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+         nav a{
+            margin: 20px;
+            text-decoration: none;
+            color:black;
+        }
+        nav button{
+            padding: 15px;
+            background-color: rgb(78, 129, 78);
+            border: none;
+            border-radius: 5px;
+        }
+        nav button a{
+            color: white;
+        }
+        .text button{
+            color: white;
+            padding: 15px;
+            background-color: rgb(78, 129, 78);
+            border: none;
+            border-radius: 5px;
+        }
+        .hero{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+        .hero-text h1{
+            font-size: 80px;
+        }
+        .hero img{
+            height: 400px;
+            width: 700px;
+        }
+        .hero-text button{
+            color: white;
+            padding: 15px;
+            background-color: rgb(78, 129, 78);
+            border: none;
+            border-radius: 5px;
+        }
+        .hero-text2{
+            text-align: center;
+        }
+        .hero-text3{
+            display: flex;
+            margin-left: 90px;
+            justify-content: space-between;
+        }
+        .hero-text h2{
+            font-size: 70px;
+        }
+        .footer{
+            background-color: #263238;
+            padding: 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .footer ul{
+            list-style: none;
+            padding: 0;
+        }
+        footer ul li{
+            margin: 5px;
+        }
+        .footer input{
+            border-radius: 5px;
+            padding: 7px;
+            background-color:#ABBED1;
+            outline: none;
+            border: none;
+        }
